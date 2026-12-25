@@ -16,6 +16,8 @@ Foi dessa necessidade que nasceu a Minha Paisagem Sonora. O aplicativo vem sendo
 
 Além de criar e personalizar paisagens sonoras, você pode salvar suas combinações favoritas, configurar movimentos e efeitos e criar ambientes dinâmicos com vários canais de áudio. O aplicativo também possui uma área dedicada à música, onde você pode criar playlists e ouvir, por exemplo, as trilhas dos seus próprios personagens, como eu faço.
 
+O aplicativo utiliza os arquivos de áudio das suas próprias pastas. Para montar suas paisagens e playlists, você precisa ter os sons e músicas salvos no computador.
+
 E que tal levar sua paisagem sonora favorita para qualquer lugar? Você também pode exportar paisagens e playlists em MP3 e levá-las em um pendrive ou cartão de memória para ouvir numa caixa de som, em um fone compatível ou no dispositivo que preferir, sem precisar manter o computador ligado. Essa foi uma das melhorias que mais me empolgaram durante o desenvolvimento!
 
 ## Downloads
